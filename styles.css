@@ -1,0 +1,105 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:80px;
+}
+
+.card{
+    width:220px;
+    background:white;
+    border-radius:6px;
+    text-align:center;
+    padding:25px 20px 15px 20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:120px;
+    height:120px;
+}
+
+.card h3{
+    letter-spacing:3px;
+    font-size:14px;
+    margin-top:15px;
+}
+
+.card p{
+    font-size:12px;
+    color:#202020;
+}
+
+.precio{
+    font-size:22px;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.estrellas{
+    color:#f7b500;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.banda{
+    padding:15px;
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+    border-bottom-left-radius:6px;
+    border-bottom-right-radius:6px;
+}
+
+.verde .precio{
+    color:#2dbfa6;
+}
+
+.verde .banda{
+    background:#2dbfa6;
+}
+
+.rojo .precio{
+    color:#ff4d3a;
+}
+
+.rojo .banda{
+    background:#ff4d3a;
+}
+
+.naranja .precio{
+    color:#f5a623;
+}
+
+.naranja .banda{
+    background:#f5a623;
+}
+
+.verde:hover .precio{
+    color:#1e8f7d;
+}
+
+.verde:hover .banda{
+    background:#1e8f7d;
+}
+
+.rojo:hover .precio{
+    color:#c83424;
+}
+
+.rojo:hover .banda{
+    background:#c83424;
+}
+
+.naranja:hover .precio{
+    color:#c88210;
+}
+
+.naranja:hover .banda{
+    background:#c88210;
+}
